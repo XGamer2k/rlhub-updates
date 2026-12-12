@@ -1,12 +1,13 @@
 {
   "schemaVersion": 1,
   "packageName": "com.rlhub.app",
-  "versionCode": 34,
-  "versionName": "0.16",
-  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v0.16/RLHubv0.16.apk",
-  "sha256": "5f5ebe312e69cac25c5633350e1c594ef91c0d37e21ab71f91f2605606cf539f",
-  "sizeBytes": 68951021,
+  "versionCode": 35,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.0.1/RLHubv1.0.1.apk",
+  "sha256": "3b80a07819a32cc25d61f2979404df781820460a0b7062dc52fc8c874a04a14b",
+  "sizeBytes": 69111653,
   "minSdk": 28,
-  "publishedAt": "2026-12-12T01:41:45Z",
-  "releaseNotes": "RL Hub v0.16 — PC Twitch player controls\n\n- Control the ordinary-browser player on your PC from Settings > Twitch player.\n- Choose a channel and session limit, request play, pause or stop, and keep playback running when changing tabs.\n- See browser connection, current channel, pending controls and session end time.\n- Reuses the existing private worker connection key with the new PC companion.\n- Keeps accounts, ranks, tournaments, Shop, appearance and phone updates.\n\nKeep the PC and its browser running. Twitch sign-in stays on the PC, and playback\nmay require an initial Play click there. Claims remain manual. The controller\ncannot detect when all rewards are ready or verify Drops credit automatically."
+  "publishedAt": "2026-12-12T06:18:13Z",
+  "releaseNotes": "RL Hub v1.0.1 — compact Item Shop\n\n- Browse smaller item cards with three or four items per row on supported screen sizes.\n- Expand or collapse each Shop section independently.\n- Open item details for dated past Credit prices matched to the exact product and paint.\n- See the archive's observation date and keep saved history available offline.\n- Find supported 3D item previews through RLShop's catalogue in a browser tab.\n- Keep in-app wireless updates and the existing app identity and saved settings.\n\nPrice history coverage varies and can lag the game. Bundle contents and other\ncurrencies are not compared with individual Credit prices. Preview availability,\npaint selection and car compatibility depend on the external viewer. This update\ndoes not include a native car renderer or change the PC Twitch companion."
 }
+
