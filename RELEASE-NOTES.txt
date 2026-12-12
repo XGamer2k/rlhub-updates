@@ -1,7 +1,9 @@
-RL Hub v1.0.3 — Pentathlon menu order
+RL Hub v1.0.4 — Shop presentation and car preview links
 
-- Match the confirmed in-game 3v3 Pentathlon menu: Super Cube, G-Force Frenzy, Rumble, Dropshot, Heatseeker.
-- Keep the mode dropdown, combined second-chance cards and earlier confirmed rotations.
-- Unknown rotation orders remain clearly labelled; this does not reverse unrelated tournaments.
+- Keep App updates first in Settings and move Twitch player controls to the bottom.
+- Show Featured, Supersonic Customs, car/DLC collections, Bundles, then RLCS collections.
+- Remove tournament reward cups from the Shop and its listing count.
+- Use verified regular-catalogue pictures for Crimson Octane, Sky Blue Mainframe, Chromagic and Titanium White Hyperhum: Inverted, with source links and image fallbacks.
+- Open verified item/paint pages directly in the external interactive 3D viewer; keep current price and price history in item details.
 
-No collector update is required. Twitch cloud-viewer research is separate and no cloud viewing is enabled by this patch.
+Some inventory art, including Araki, remains a generic texture where an authentic replacement was not verified. Other preview links open the catalogue to select the item. A viewer inside RL Hub and combined bundle loadouts remain separate work. No collector or Twitch worker update is needed.

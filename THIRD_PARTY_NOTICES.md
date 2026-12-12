@@ -1,5 +1,9 @@
 # Third-party notices
 
+## Item catalogue thumbnails
+
+Selected exact-product/paint thumbnails link to RL Garage's public regular item catalogue, with a visible source link in the Shop and item details. These are inventory/catalogue pictures, not Car Designer/design-gallery output. No RL Garage image files are bundled in the APK. The game artwork and trademarks identify their respective products and belong to their rights holders. See [RL Garage's catalogue](https://rocket-league.com/items) and [terms](https://rocket-league.com/terms-of-use). RL Hub is an unofficial, non-commercial fan app and is not endorsed by Epic Games or Psyonix.
+
 ## Tournament mode names
 
 The game-mode index/name facts are cross-checked against the public [rldump binary-extracted dataset](https://github.com/mattzink/rldump/blob/f490fbe6f1d5082497129bc2e0eef7541c367cd6/src/rldump/Data/gamemodes.json) and the user's in-game rotation screenshots. Game-mode indices are separate from playlist IDs. Rocket League names identify the game modes and belong to their respective rights holders.
