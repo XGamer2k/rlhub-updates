@@ -1,0 +1,11 @@
+RL Hub v0.16 — PC Twitch player controls
+
+- Control the ordinary-browser player on your PC from Settings > Twitch player.
+- Choose a channel and session limit, request play, pause or stop, and keep playback running when changing tabs.
+- See browser connection, current channel, pending controls and session end time.
+- Reuses the existing private worker connection key with the new PC companion.
+- Keeps accounts, ranks, tournaments, Shop, appearance and phone updates.
+
+Keep the PC and its browser running. Twitch sign-in stays on the PC, and playback
+may require an initial Play click there. Claims remain manual. The controller
+cannot detect when all rewards are ready or verify Drops credit automatically.
