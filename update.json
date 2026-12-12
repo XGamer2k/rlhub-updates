@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.rlhub.app",
-  "versionCode": 35,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.0.1/RLHubv1.0.1.apk",
-  "sha256": "3b80a07819a32cc25d61f2979404df781820460a0b7062dc52fc8c874a04a14b",
-  "sizeBytes": 69111653,
+  "versionCode": 36,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.0.2/RLHubv1.0.2.apk",
+  "sha256": "b75509ebd4b1c87f05668a093d5de8df249c714edd264e748e1ed8a3fefd9d97",
+  "sizeBytes": 68057303,
   "minSdk": 28,
-  "publishedAt": "2026-12-12T06:18:13Z",
-  "releaseNotes": "RL Hub v1.0.1 — compact Item Shop\n\n- Browse smaller item cards with three or four items per row on supported screen sizes.\n- Expand or collapse each Shop section independently.\n- Open item details for dated past Credit prices matched to the exact product and paint.\n- See the archive's observation date and keep saved history available offline.\n- Find supported 3D item previews through RLShop's catalogue in a browser tab.\n- Keep in-app wireless updates and the existing app identity and saved settings.\n\nPrice history coverage varies and can lag the game. Bundle contents and other\ncurrencies are not compared with individual Credit prices. Preview availability,\npaint selection and car compatibility depend on the external viewer. This update\ndoes not include a native car renderer or change the PC Twitch companion."
+  "publishedAt": "2026-12-12T06:48:03Z",
+  "releaseNotes": "RL Hub v1.0.2 — Pentathlon mode names\n\n- Name all previously reported unknown Pentathlon mode IDs using a binary-extracted game-mode table.\n- Adds Hoops, Dropshot, Dropshot Rumble, Spike Drop, Speed Demon, Rocket Labs Medley, Super Cube, Split Shot Snow Day and more.\n- Keeps the approved mode dropdown and grouped second-chance tournament cards.\n- Preserves the in-game-confirmed rotation order for known sets; other sets clearly show that play order is unconfirmed.\n- Keeps future unknown IDs visible rather than guessing a mode name.\n\nShop features, saved accounts and in-app wireless updates are retained.\nThis patch does not require a collector update. Twitch viewer changes remain for a later version."
 }
-
