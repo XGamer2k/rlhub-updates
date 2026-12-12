@@ -1,5 +1,9 @@
 # Third-party notices
 
+## Tournament mode names
+
+The game-mode index/name facts are cross-checked against the public [rldump binary-extracted dataset](https://github.com/mattzink/rldump/blob/f490fbe6f1d5082497129bc2e0eef7541c367cd6/src/rldump/Data/gamemodes.json) and the user's in-game rotation screenshots. Game-mode indices are separate from playlist IDs. Rocket League names identify the game modes and belong to their respective rights holders.
+
 ## Past Item Shop listings
 
 Past listing dates and Credit prices use the public [rl.source.gs store history feed](https://rl.source.gs/api/store/history/), with visible attribution and a link to [the provider](https://rl.source.gs/about/) in the item detail sheet. Its archive includes imported records, can lag the game, and is not a live availability or trading-price service. Product and paint IDs are matched exactly; unsupported bundle listings have no individual price comparison.

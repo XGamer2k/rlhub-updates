@@ -1,13 +1,10 @@
-RL Hub v1.0.1 — compact Item Shop
+RL Hub v1.0.2 — Pentathlon mode names
 
-- Browse smaller item cards with three or four items per row on supported screen sizes.
-- Expand or collapse each Shop section independently.
-- Open item details for dated past Credit prices matched to the exact product and paint.
-- See the archive's observation date and keep saved history available offline.
-- Find supported 3D item previews through RLShop's catalogue in a browser tab.
-- Keep in-app wireless updates and the existing app identity and saved settings.
+- Name all previously reported unknown Pentathlon mode IDs using a binary-extracted game-mode table.
+- Adds Hoops, Dropshot, Dropshot Rumble, Spike Drop, Speed Demon, Rocket Labs Medley, Super Cube, Split Shot Snow Day and more.
+- Keeps the approved mode dropdown and grouped second-chance tournament cards.
+- Preserves the in-game-confirmed rotation order for known sets; other sets clearly show that play order is unconfirmed.
+- Keeps future unknown IDs visible rather than guessing a mode name.
 
-Price history coverage varies and can lag the game. Bundle contents and other
-currencies are not compared with individual Credit prices. Preview availability,
-paint selection and car compatibility depend on the external viewer. This update
-does not include a native car renderer or change the PC Twitch companion.
+Shop features, saved accounts and in-app wireless updates are retained.
+This patch does not require a collector update. Twitch viewer changes remain for a later version.
