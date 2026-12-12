@@ -1,10 +1,7 @@
-RL Hub v1.0.2 — Pentathlon mode names
+RL Hub v1.0.3 — Pentathlon menu order
 
-- Name all previously reported unknown Pentathlon mode IDs using a binary-extracted game-mode table.
-- Adds Hoops, Dropshot, Dropshot Rumble, Spike Drop, Speed Demon, Rocket Labs Medley, Super Cube, Split Shot Snow Day and more.
-- Keeps the approved mode dropdown and grouped second-chance tournament cards.
-- Preserves the in-game-confirmed rotation order for known sets; other sets clearly show that play order is unconfirmed.
-- Keeps future unknown IDs visible rather than guessing a mode name.
+- Match the confirmed in-game 3v3 Pentathlon menu: Super Cube, G-Force Frenzy, Rumble, Dropshot, Heatseeker.
+- Keep the mode dropdown, combined second-chance cards and earlier confirmed rotations.
+- Unknown rotation orders remain clearly labelled; this does not reverse unrelated tournaments.
 
-Shop features, saved accounts and in-app wireless updates are retained.
-This patch does not require a collector update. Twitch viewer changes remain for a later version.
+No collector update is required. Twitch cloud-viewer research is separate and no cloud viewing is enabled by this patch.
