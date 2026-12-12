@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.rlhub.app",
-  "versionCode": 37,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.0.3/RLHubv1.0.3.apk",
-  "sha256": "0ccf08ea5aeda107f114c815b862f41704fb686e075df1a40c94970f06d0df17",
-  "sizeBytes": 68057303,
+  "versionCode": 38,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.0.4/RLHubv1.0.4.apk",
+  "sha256": "90dacbe62079154ef93dcc02ff155287a5c8f293085be21c10a2651d3255b7b5",
+  "sizeBytes": 69132925,
   "minSdk": 28,
-  "publishedAt": "2026-12-12T07:11:13Z",
-  "releaseNotes": "RL Hub v1.0.3 — Pentathlon menu order\n\n- Match the confirmed in-game 3v3 Pentathlon menu: Super Cube, G-Force Frenzy, Rumble, Dropshot, Heatseeker.\n- Keep the mode dropdown, combined second-chance cards and earlier confirmed rotations.\n- Unknown rotation orders remain clearly labelled; this does not reverse unrelated tournaments.\n\nNo collector update is required. Twitch cloud-viewer research is separate and no cloud viewing is enabled by this patch."
+  "publishedAt": "2026-12-12T21:54:41Z",
+  "releaseNotes": "RL Hub v1.0.4 — Shop presentation and car preview links\n\n- Keep App updates first in Settings and move Twitch player controls to the bottom.\n- Show Featured, Supersonic Customs, car/DLC collections, Bundles, then RLCS collections.\n- Remove tournament reward cups from the Shop and its listing count.\n- Use verified regular-catalogue pictures for Crimson Octane, Sky Blue Mainframe, Chromagic and Titanium White Hyperhum: Inverted, with source links and image fallbacks.\n- Open verified item/paint pages directly in the external interactive 3D viewer; keep current price and price history in item details.\n\nSome inventory art, including Araki, remains a generic texture where an authentic replacement was not verified. Other preview links open the catalogue to select the item. A viewer inside RL Hub and combined bundle loadouts remain separate work. No collector or Twitch worker update is needed."
 }
