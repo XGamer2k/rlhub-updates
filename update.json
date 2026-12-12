@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "packageName": "com.rlhub.app",
+  "versionCode": 34,
+  "versionName": "0.16",
+  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v0.16/RLHubv0.16.apk",
+  "sha256": "5f5ebe312e69cac25c5633350e1c594ef91c0d37e21ab71f91f2605606cf539f",
+  "sizeBytes": 68951021,
+  "minSdk": 28,
+  "publishedAt": "2026-12-12T01:41:45Z",
+  "releaseNotes": "RL Hub v0.16 — PC Twitch player controls\n\n- Control the ordinary-browser player on your PC from Settings > Twitch player.\n- Choose a channel and session limit, request play, pause or stop, and keep playback running when changing tabs.\n- See browser connection, current channel, pending controls and session end time.\n- Reuses the existing private worker connection key with the new PC companion.\n- Keeps accounts, ranks, tournaments, Shop, appearance and phone updates.\n\nKeep the PC and its browser running. Twitch sign-in stays on the PC, and playback\nmay require an initial Play click there. Claims remain manual. The controller\ncannot detect when all rewards are ready or verify Drops credit automatically."
+}
