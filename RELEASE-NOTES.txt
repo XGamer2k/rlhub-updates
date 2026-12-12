@@ -1,9 +1,10 @@
-RL Hub v1.0.4 — Shop presentation and car preview links
+RL Hub v1.0.5 — In-app item previews
 
-- Keep App updates first in Settings and move Twitch player controls to the bottom.
-- Show Featured, Supersonic Customs, car/DLC collections, Bundles, then RLCS collections.
-- Remove tournament reward cups from the Shop and its listing count.
-- Use verified regular-catalogue pictures for Crimson Octane, Sky Blue Mainframe, Chromagic and Titanium White Hyperhum: Inverted, with source links and image fallbacks.
-- Open verified item/paint pages directly in the external interactive 3D viewer; keep current price and price history in item details.
+- Tap See 3D Preview to open the item's normal RLShop page inside RL Hub, positioned at the interactive car viewer when available.
+- Use game product IDs directly, so newly rotated items no longer require a catalogue search or a hand-maintained item-link table.
+- Select recognised item paints automatically and keep a clear manual-selection fallback for unknown paints.
+- Keep current price and price history in item details when closing the preview.
+- Add verified on-car catalogue pictures for Crimson Affluenter and Sky Blue Octane: Ombre; keep earlier exact-item replacements.
+- Show paint colour chips on compact cards, identify inspected decal textures clearly, and retry artwork after checking the Shop again.
 
-Some inventory art, including Araki, remains a generic texture where an authentic replacement was not verified. Other preview links open the catalogue to select the item. A viewer inside RL Hub and combined bundle loadouts remain separate work. No collector or Twitch worker update is needed.
+The viewer remains hosted by RLShop; some items have no supported preview, and rendering depends on the device's Android WebView. Agamid and some other thumbnails remain inventory textures where no suitable coloured image was verified. This is not a combined bundle designer. No collector or Twitch worker update is needed.
