@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.rlhub.app",
-  "versionCode": 36,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.0.2/RLHubv1.0.2.apk",
-  "sha256": "b75509ebd4b1c87f05668a093d5de8df249c714edd264e748e1ed8a3fefd9d97",
+  "versionCode": 37,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.0.3/RLHubv1.0.3.apk",
+  "sha256": "0ccf08ea5aeda107f114c815b862f41704fb686e075df1a40c94970f06d0df17",
   "sizeBytes": 68057303,
   "minSdk": 28,
-  "publishedAt": "2026-12-12T06:48:03Z",
-  "releaseNotes": "RL Hub v1.0.2 — Pentathlon mode names\n\n- Name all previously reported unknown Pentathlon mode IDs using a binary-extracted game-mode table.\n- Adds Hoops, Dropshot, Dropshot Rumble, Spike Drop, Speed Demon, Rocket Labs Medley, Super Cube, Split Shot Snow Day and more.\n- Keeps the approved mode dropdown and grouped second-chance tournament cards.\n- Preserves the in-game-confirmed rotation order for known sets; other sets clearly show that play order is unconfirmed.\n- Keeps future unknown IDs visible rather than guessing a mode name.\n\nShop features, saved accounts and in-app wireless updates are retained.\nThis patch does not require a collector update. Twitch viewer changes remain for a later version."
+  "publishedAt": "2026-12-12T07:11:13Z",
+  "releaseNotes": "RL Hub v1.0.3 — Pentathlon menu order\n\n- Match the confirmed in-game 3v3 Pentathlon menu: Super Cube, G-Force Frenzy, Rumble, Dropshot, Heatseeker.\n- Keep the mode dropdown, combined second-chance cards and earlier confirmed rotations.\n- Unknown rotation orders remain clearly labelled; this does not reverse unrelated tournaments.\n\nNo collector update is required. Twitch cloud-viewer research is separate and no cloud viewing is enabled by this patch."
 }
