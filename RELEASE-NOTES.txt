@@ -1,11 +1,13 @@
-RL Hub v0.16 — PC Twitch player controls
+RL Hub v1.0.1 — compact Item Shop
 
-- Control the ordinary-browser player on your PC from Settings > Twitch player.
-- Choose a channel and session limit, request play, pause or stop, and keep playback running when changing tabs.
-- See browser connection, current channel, pending controls and session end time.
-- Reuses the existing private worker connection key with the new PC companion.
-- Keeps accounts, ranks, tournaments, Shop, appearance and phone updates.
+- Browse smaller item cards with three or four items per row on supported screen sizes.
+- Expand or collapse each Shop section independently.
+- Open item details for dated past Credit prices matched to the exact product and paint.
+- See the archive's observation date and keep saved history available offline.
+- Find supported 3D item previews through RLShop's catalogue in a browser tab.
+- Keep in-app wireless updates and the existing app identity and saved settings.
 
-Keep the PC and its browser running. Twitch sign-in stays on the PC, and playback
-may require an initial Play click there. Claims remain manual. The controller
-cannot detect when all rewards are ready or verify Drops credit automatically.
+Price history coverage varies and can lag the game. Bundle contents and other
+currencies are not compared with individual Credit prices. Preview availability,
+paint selection and car compatibility depend on the external viewer. This update
+does not include a native car renderer or change the PC Twitch companion.

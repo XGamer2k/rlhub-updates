@@ -1,5 +1,13 @@
 # Third-party notices
 
+## Past Item Shop listings
+
+Past listing dates and Credit prices use the public [rl.source.gs store history feed](https://rl.source.gs/api/store/history/), with visible attribution and a link to [the provider](https://rl.source.gs/about/) in the item detail sheet. Its archive includes imported records, can lag the game, and is not a live availability or trading-price service. Product and paint IDs are matched exactly; unsupported bundle listings have no individual price comparison.
+
+## External item previews
+
+The optional **Find a 3D preview** action opens [RLShop's catalogue](https://rlshop.gg/items) in a browser tab. Users select the matching item and paint on that site. Viewer availability and car compatibility depend on RLShop. No viewer engine, models, videos or other RLShop media are bundled or mirrored in RL Hub.
+
 ## Twitch trial browser and campaign discovery
 
 The separate worker uses [Playwright](https://github.com/microsoft/playwright), licensed under Apache License 2.0. Dependencies are installed from the pinned package lock; no browser binary or signed-in profile is bundled. Campaign discovery uses the unofficial [Drops Alerts](https://dropsalerts.com/docs) public feed with its anonymous request interval. Twitch and Rocket League names identify the services; this experimental viewer is not endorsed by Twitch, Epic Games or Psyonix.
