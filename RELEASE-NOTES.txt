@@ -1,8 +1,12 @@
-RL Hub v1.0.6 — Lighter item previews
+RL Hub v1.1.0 — Search and track shop items
 
-- Restore the browser-based 3D preview flow following reports of lag inside RL Hub.
-- Keep direct product-ID links and recognised paint selection, so new items open without a catalogue search.
-- Retain the latest catalogue thumbnails, paint chips, price history and Shop layout.
-- Remove the embedded WebView and its background lifecycle.
+- Open Shop > Search & Track to search the 9,312-item catalogue, select an item and tap Track.
+- Choose Any paint, Unpainted or a specific paint for paintable items.
+- Receive alerts for exact item/paint matches in individual Shop listings and bundle contents.
+- Check the public Shop independently of the collector about every 15 minutes. Android may delay checks; RL Hub alerts and Android notifications must be enabled.
+- Keep the included catalogue searchable offline, with a public catalogue refresh and visible rl.source.gs attribution.
+- Preserve browser-based 3D previews, current artwork, price history and Shop layout.
 
-Some thumbnails remain inventory textures where a suitable coloured picture is unavailable. The interactive viewer is hosted by RLShop and depends on the user's browser. No collector or Twitch worker update is needed.
+Tracking needs no collector key. No cloud collector or PC Twitch worker update is needed. For a friend trial, share only the APK or public release link, and keep source ZIPs and owner keys private.
+
+Version code/name: 41 / 1.1.0. No backend update is required.

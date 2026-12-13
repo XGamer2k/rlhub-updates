@@ -1,5 +1,9 @@
 # Third-party notices
 
+## Item catalogue search and tracking
+
+The searchable item catalogue uses the public [rl.source.gs item feed](https://rl.source.gs/api/items/). The included offline snapshot contains 9,312 item records (provider build 26349479, extracted 26 November 2026); refreshed metadata retains the provider's provenance. The tracking screen displays a visible, tappable **Item catalogue from rl.source.gs** link. Requests use public feeds without a collector key. The [source.gs API policy](https://source.gs/api/) calls for reasonable request rates and linkbacks and prohibits presenting wholesale republished data as one's own. This catalogue is attributed to rl.source.gs; RL Hub claims no ownership of the provider's data or Rocket League artwork. Game names, item names and trademarks belong to their respective rights holders. Catalogue presence and paint metadata do not guarantee current Shop availability.
+
 ## Item catalogue thumbnails
 
 Selected exact-product/paint thumbnails link to RL Garage's public regular item catalogue, with a visible source link in the Shop and item details. These are inventory/catalogue pictures, not Car Designer/design-gallery output. No RL Garage image files are bundled in the APK. The game artwork and trademarks identify their respective products and belong to their rights holders. See [RL Garage's catalogue](https://rocket-league.com/items) and [terms](https://rocket-league.com/terms-of-use). RL Hub is an unofficial, non-commercial fan app and is not endorsed by Epic Games or Psyonix.

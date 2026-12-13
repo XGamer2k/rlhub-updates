@@ -1,17 +1,15 @@
-# RL Hub app updates
+# RL Hub for Android
 
-Installers and release information for the RL Hub Android companion app.
+[Download the latest RL Hub installer](https://github.com/XGamer2k/rlhub-updates/releases/latest).
 
-## Download on your phone
+Already have RL Hub? Open **Settings > App updates > Check for updates**, download, then confirm Android's installation prompt. Keep the existing app installed to preserve its settings.
 
-Open the [latest release](https://github.com/XGamer2k/rlhub-updates/releases/latest), expand **Assets**, and download **RLHubv1.0.6.apk**. Open the APK and confirm Android's installation prompt. The installer is public and does not require a GitHub account.
+## v1.1.0 — Shop item alerts
 
-If RL Hub v0.14.1 or later is already installed, open **Settings > App updates > Check for updates**, then download and confirm the Android update. Keep the existing app installed to preserve saved accounts and encrypted settings.
+Open **Shop > Search & Track**, search for an item, choose a paint if needed, then tap **Track**. Alerts cover exact item/paint matches in individual offers and bundle contents. Allow notifications. Checks run about every 15 minutes, subject to Android sleep, battery and network restrictions; they do not run while the phone is off.
 
-v1.0.6 restores the lighter **browser-based 3D preview** flow after reports of lag inside RL Hub. **See 3D Preview** opens the normal RLShop item page through the browser. Direct game product-ID links and recognised paint selection are retained, so newly rotated items no longer require a catalogue search. Viewer support and rendering depend on RLShop and the browser.
+Friends can install the APK from a release page and try Shop tracking and public feeds without the owner's Service API key. Do not share owner service/worker keys, project ZIPs, signing keys or browser sessions. Private rank and detailed tournament services require separately authorised access; this release does not add per-friend backend credentials.
 
-The latest exact-item catalogue thumbnails, paint chips, inspected-texture labels, artwork retry, compact Shop, section order and dated past Credit prices are retained. Some thumbnails still have no verified coloured replacement, and history coverage varies by item. Named Pentathlon modes, combined second-chance cards and confirmed rotation orders remain.
+This public repository distributes installers, update metadata and release details. App source and private server credentials are not distributed here. Android 9 or newer is required. RL Hub is an unofficial companion and is not affiliated with Psyonix or Epic Games.
 
-Private data-service features require your own service configuration. Personal accounts, connection keys and saved settings are not included in the installer. Twitch controls use the separate PC companion; that computer must remain awake. Twitch sign-in stays on the PC and claims remain manual. No collector or worker update is needed.
-
-This distribution repository contains installers, version details, release notes and third-party notices. Project source and the PC companion are not published here. RL Hub is not endorsed by Twitch, Epic Games or Psyonix.
+[Third-party notices](THIRD_PARTY_NOTICES.md) · [Release notes](RELEASE-NOTES.txt)
