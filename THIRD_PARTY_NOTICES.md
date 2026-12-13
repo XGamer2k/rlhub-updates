@@ -12,9 +12,9 @@ The game-mode index/name facts are cross-checked against the public [rldump bina
 
 Past listing dates and Credit prices use the public [rl.source.gs store history feed](https://rl.source.gs/api/store/history/), with visible attribution and a link to [the provider](https://rl.source.gs/about/) in the item detail sheet. Its archive includes imported records, can lag the game, and is not a live availability or trading-price service. Product and paint IDs are matched exactly; unsupported bundle listings have no individual price comparison.
 
-## Item previews hosted by RLShop
+## External item previews hosted by RLShop
 
-The optional **See 3D Preview** action loads the normal [RLShop](https://rlshop.gg/items) item page in an Android WebView inside RL Hub, with visible attribution and an external-browser option. The page is positioned at its interactive preview when available; the provider's content and controls remain accessible. Product IDs route to canonical item pages, and recognised paint names select the requested paint. Unknown paints require manual selection. Viewer availability, car compatibility and rendering depend on RLShop and the device's WebView. No viewer engine, models, videos or other RLShop media are bundled, extracted or mirrored in RL Hub.
+The optional **See 3D Preview** action opens the normal [RLShop](https://rlshop.gg/items) item page through the user's browser. Product IDs route directly to canonical item pages, and recognised paint names select the requested paint. Unknown paints require manual selection. Viewer availability, car compatibility and rendering depend on RLShop and the browser. No viewer engine, models, videos or other RLShop media are bundled, extracted or mirrored in RL Hub.
 
 ## Twitch trial browser and campaign discovery
 
