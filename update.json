@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.rlhub.app",
-  "versionCode": 39,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.0.5/RLHubv1.0.5.apk",
-  "sha256": "7b8ee053bb5d198abf3b2fd62f1863aad2cc5b5d1ae885b981b1be7d8979079b",
-  "sizeBytes": 68155991,
+  "versionCode": 40,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.0.6/RLHubv1.0.6.apk",
+  "sha256": "a102ca7d6eb3bcfa93a789410f3a07ee705838a4564258bee41f9a3fe89b6fdb",
+  "sizeBytes": 68090371,
   "minSdk": 28,
-  "publishedAt": "2026-12-12T22:23:41Z",
-  "releaseNotes": "RL Hub v1.0.5 — In-app item previews\n\n- Tap See 3D Preview to open the item's normal RLShop page inside RL Hub, positioned at the interactive car viewer when available.\n- Use game product IDs directly, so newly rotated items no longer require a catalogue search or a hand-maintained item-link table.\n- Select recognised item paints automatically and keep a clear manual-selection fallback for unknown paints.\n- Keep current price and price history in item details when closing the preview.\n- Add verified on-car catalogue pictures for Crimson Affluenter and Sky Blue Octane: Ombre; keep earlier exact-item replacements.\n- Show paint colour chips on compact cards, identify inspected decal textures clearly, and retry artwork after checking the Shop again.\n\nThe viewer remains hosted by RLShop; some items have no supported preview, and rendering depends on the device's Android WebView. Agamid and some other thumbnails remain inventory textures where no suitable coloured image was verified. This is not a combined bundle designer. No collector or Twitch worker update is needed."
+  "publishedAt": "2026-12-13T05:30:08Z",
+  "releaseNotes": "RL Hub v1.0.6 — Lighter item previews\n\n- Restore the browser-based 3D preview flow following reports of lag inside RL Hub.\n- Keep direct product-ID links and recognised paint selection, so new items open without a catalogue search.\n- Retain the latest catalogue thumbnails, paint chips, price history and Shop layout.\n- Remove the embedded WebView and its background lifecycle.\n\nSome thumbnails remain inventory textures where a suitable coloured picture is unavailable. The interactive viewer is hosted by RLShop and depends on the user's browser. No collector or Twitch worker update is needed."
 }
