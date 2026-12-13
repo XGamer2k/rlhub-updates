@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.rlhub.app",
-  "versionCode": 40,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.0.6/RLHubv1.0.6.apk",
-  "sha256": "a102ca7d6eb3bcfa93a789410f3a07ee705838a4564258bee41f9a3fe89b6fdb",
-  "sizeBytes": 68090371,
+  "versionCode": 41,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.1.0/RLHubv1.1.0.apk",
+  "sha256": "7dbdf131318e46e6417eb04bac8bc2d14ae2405d75bf6b9fc6951adbe3e01711",
+  "sizeBytes": 50667508,
   "minSdk": 28,
-  "publishedAt": "2026-12-13T05:30:08Z",
-  "releaseNotes": "RL Hub v1.0.6 — Lighter item previews\n\n- Restore the browser-based 3D preview flow following reports of lag inside RL Hub.\n- Keep direct product-ID links and recognised paint selection, so new items open without a catalogue search.\n- Retain the latest catalogue thumbnails, paint chips, price history and Shop layout.\n- Remove the embedded WebView and its background lifecycle.\n\nSome thumbnails remain inventory textures where a suitable coloured picture is unavailable. The interactive viewer is hosted by RLShop and depends on the user's browser. No collector or Twitch worker update is needed."
+  "publishedAt": "2026-12-13T11:10:44Z",
+  "releaseNotes": "RL Hub v1.1.0 — Search and track shop items\n\n- Open Shop > Search & Track to search the 9,312-item catalogue, select an item and tap Track.\n- Choose Any paint, Unpainted or a specific paint for paintable items.\n- Receive alerts for exact item/paint matches in individual Shop listings and bundle contents.\n- Check the public Shop independently of the collector about every 15 minutes. Android may delay checks; RL Hub alerts and Android notifications must be enabled.\n- Keep the included catalogue searchable offline, with a public catalogue refresh and visible rl.source.gs attribution.\n- Preserve browser-based 3D previews, current artwork, price history and Shop layout.\n\nTracking needs no collector key. No cloud collector or PC Twitch worker update is needed. For a friend trial, share only the APK or public release link, and keep source ZIPs and owner keys private.\n\nVersion code/name: 41 / 1.1.0. No backend update is required."
 }
