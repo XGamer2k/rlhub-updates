@@ -1,11 +1,11 @@
-RL Hub v1.2.0 — Your Home and notification inbox
+RL Hub v1.2.1 — Tracker profile links
 
-- Choose your main account on Home and see its saved 1v1, 2v2 and 3v3 ranks with their update time.
-- See tracked items currently available in the Shop, including bundles, and open their offer details.
-- Open the bell for a full-screen Notification inbox with All, Unread, Shop, Tournaments, News and Drops filters.
-- Keep local alert history and read status for up to 30 days and 200 entries, even after dismissing Android notifications.
-- Stop expired Drops leaving unread badges, and save late in-game reminders silently as history.
+- Repair saved short Tracker links when opening them through the full Rocket League profile route.
+- Leave the optional Tracker URL blank to generate a profile link from the saved Epic display name or SteamID64.
+- Preserve valid Epic, Steam, PlayStation and Xbox profiles, with names safely encoded.
+- Preview the link in Edit account, flag malformed explicit links and explain missing lookup details.
+- Keep existing saved accounts, rank/replay identifiers, personalised Home and notification inbox.
 
-Current cached news and non-ended Drops are imported. Other alert history starts with this update; previously dismissed system notifications cannot be recovered. Android can delay background checks. Home refreshes the public Shop without adding rank/game-session requests.
+Tracker's own outages or missing profiles remain outside RL Hub's control. No collector or trial-key changes are required.
 
-Version code/name: 42 / 1.2.0. Guided setup, connection checks, 3D previews and Twitch controls are unchanged. No collector update is required.
+Version code/name: 43 / 1.2.1.
