@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.rlhub.app",
-  "versionCode": 41,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.1.0/RLHubv1.1.0.apk",
-  "sha256": "7dbdf131318e46e6417eb04bac8bc2d14ae2405d75bf6b9fc6951adbe3e01711",
-  "sizeBytes": 50667508,
+  "versionCode": 42,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.2.0/RLHubv1.2.0.apk",
+  "sha256": "c7f0315c3ecc9f62e7fe0b1d597a1f645628a4284a069620ef3ba4f83f1e3598",
+  "sizeBytes": 50782196,
   "minSdk": 28,
-  "publishedAt": "2026-12-13T11:10:44Z",
-  "releaseNotes": "RL Hub v1.1.0 — Search and track shop items\n\n- Open Shop > Search & Track to search the 9,312-item catalogue, select an item and tap Track.\n- Choose Any paint, Unpainted or a specific paint for paintable items.\n- Receive alerts for exact item/paint matches in individual Shop listings and bundle contents.\n- Check the public Shop independently of the collector about every 15 minutes. Android may delay checks; RL Hub alerts and Android notifications must be enabled.\n- Keep the included catalogue searchable offline, with a public catalogue refresh and visible rl.source.gs attribution.\n- Preserve browser-based 3D previews, current artwork, price history and Shop layout.\n\nTracking needs no collector key. No cloud collector or PC Twitch worker update is needed. For a friend trial, share only the APK or public release link, and keep source ZIPs and owner keys private.\n\nVersion code/name: 41 / 1.1.0. No backend update is required."
+  "publishedAt": "2026-12-14T05:23:44Z",
+  "releaseNotes": "RL Hub v1.2.0 — Your Home and notification inbox\n\n- Choose your main account on Home and see its saved 1v1, 2v2 and 3v3 ranks with their update time.\n- See tracked items currently available in the Shop, including bundles, and open their offer details.\n- Open the bell for a full-screen Notification inbox with All, Unread, Shop, Tournaments, News and Drops filters.\n- Keep local alert history and read status for up to 30 days and 200 entries, even after dismissing Android notifications.\n- Stop expired Drops leaving unread badges, and save late in-game reminders silently as history.\n\nCurrent cached news and non-ended Drops are imported. Other alert history starts with this update; previously dismissed system notifications cannot be recovered. Android can delay background checks. Home refreshes the public Shop without adding rank/game-session requests.\n\nVersion code/name: 42 / 1.2.0. Guided setup, connection checks, 3D previews and Twitch controls are unchanged. No collector update is required."
 }
