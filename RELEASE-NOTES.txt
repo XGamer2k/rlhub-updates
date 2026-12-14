@@ -1,12 +1,11 @@
-RL Hub v1.1.0 — Search and track shop items
+RL Hub v1.2.0 — Your Home and notification inbox
 
-- Open Shop > Search & Track to search the 9,312-item catalogue, select an item and tap Track.
-- Choose Any paint, Unpainted or a specific paint for paintable items.
-- Receive alerts for exact item/paint matches in individual Shop listings and bundle contents.
-- Check the public Shop independently of the collector about every 15 minutes. Android may delay checks; RL Hub alerts and Android notifications must be enabled.
-- Keep the included catalogue searchable offline, with a public catalogue refresh and visible rl.source.gs attribution.
-- Preserve browser-based 3D previews, current artwork, price history and Shop layout.
+- Choose your main account on Home and see its saved 1v1, 2v2 and 3v3 ranks with their update time.
+- See tracked items currently available in the Shop, including bundles, and open their offer details.
+- Open the bell for a full-screen Notification inbox with All, Unread, Shop, Tournaments, News and Drops filters.
+- Keep local alert history and read status for up to 30 days and 200 entries, even after dismissing Android notifications.
+- Stop expired Drops leaving unread badges, and save late in-game reminders silently as history.
 
-Tracking needs no collector key. No cloud collector or PC Twitch worker update is needed. For a friend trial, share only the APK or public release link, and keep source ZIPs and owner keys private.
+Current cached news and non-ended Drops are imported. Other alert history starts with this update; previously dismissed system notifications cannot be recovered. Android can delay background checks. Home refreshes the public Shop without adding rank/game-session requests.
 
-Version code/name: 41 / 1.1.0. No backend update is required.
+Version code/name: 42 / 1.2.0. Guided setup, connection checks, 3D previews and Twitch controls are unchanged. No collector update is required.

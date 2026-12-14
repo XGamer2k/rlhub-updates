@@ -4,11 +4,15 @@
 
 Already have RL Hub? Open **Settings > App updates > Check for updates**, download, then confirm Android's installation prompt. Keep the existing app installed to preserve its settings.
 
-## v1.1.0 — Shop item alerts
+## v1.2.0 — Your Home and notification inbox
 
-Open **Shop > Search & Track**, search for an item, choose a paint if needed, then tap **Track**. Alerts cover exact item/paint matches in individual offers and bundle contents. Allow notifications. Checks run about every 15 minutes, subject to Android sleep, battery and network restrictions; they do not run while the phone is off.
+Choose your main account on Home to see saved ranks and their update time. Check tracked items currently available in the Shop, including bundle offers, and open their details.
 
-Friends can install the APK from a release page and try Shop tracking and public feeds without the owner's Service API key. Do not share owner service/worker keys, project ZIPs, signing keys or browser sessions. Private rank and detailed tournament services require separately authorised access; this release does not add per-friend backend credentials.
+The bell opens a full-screen inbox with All, Unread, Shop, Tournaments, News and Drops filters. Read status and up to 200 alerts from the last 30 days stay on your phone after you dismiss Android notifications. Current cached news and non-ended Drops are imported; previously dismissed system alerts cannot be recovered.
+
+Shop tracking and public feeds need no collector key. Background checks depend on Android's battery, sleep and network restrictions and do not run with the phone off. Private rank and detailed tournament services require separately authorised access. Each invited tester should use their own limited trial Service API key.
+
+Share the APK or public release link with friends. Keep owner service/worker keys, project ZIPs, signing keys and browser sessions private.
 
 This public repository distributes installers, update metadata and release details. App source and private server credentials are not distributed here. Android 9 or newer is required. RL Hub is an unofficial companion and is not affiliated with Psyonix or Epic Games.
 
