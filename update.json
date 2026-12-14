@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.rlhub.app",
-  "versionCode": 42,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.2.0/RLHubv1.2.0.apk",
-  "sha256": "c7f0315c3ecc9f62e7fe0b1d597a1f645628a4284a069620ef3ba4f83f1e3598",
+  "versionCode": 43,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.2.1/RLHubv1.2.1.apk",
+  "sha256": "4a4ee8900c7bf1035771a3aba66ba0d5ab7bdfc94d7b9f507692188d25f1ed37",
   "sizeBytes": 50782196,
   "minSdk": 28,
-  "publishedAt": "2026-12-14T05:23:44Z",
-  "releaseNotes": "RL Hub v1.2.0 — Your Home and notification inbox\n\n- Choose your main account on Home and see its saved 1v1, 2v2 and 3v3 ranks with their update time.\n- See tracked items currently available in the Shop, including bundles, and open their offer details.\n- Open the bell for a full-screen Notification inbox with All, Unread, Shop, Tournaments, News and Drops filters.\n- Keep local alert history and read status for up to 30 days and 200 entries, even after dismissing Android notifications.\n- Stop expired Drops leaving unread badges, and save late in-game reminders silently as history.\n\nCurrent cached news and non-ended Drops are imported. Other alert history starts with this update; previously dismissed system notifications cannot be recovered. Android can delay background checks. Home refreshes the public Shop without adding rank/game-session requests.\n\nVersion code/name: 42 / 1.2.0. Guided setup, connection checks, 3D previews and Twitch controls are unchanged. No collector update is required."
+  "publishedAt": "2026-12-14T07:53:42Z",
+  "releaseNotes": "RL Hub v1.2.1 — Tracker profile links\n\n- Repair saved short Tracker links when opening them through the full Rocket League profile route.\n- Leave the optional Tracker URL blank to generate a profile link from the saved Epic display name or SteamID64.\n- Preserve valid Epic, Steam, PlayStation and Xbox profiles, with names safely encoded.\n- Preview the link in Edit account, flag malformed explicit links and explain missing lookup details.\n- Keep existing saved accounts, rank/replay identifiers, personalised Home and notification inbox.\n\nTracker's own outages or missing profiles remain outside RL Hub's control. No collector or trial-key changes are required.\n\nVersion code/name: 43 / 1.2.1."
 }
