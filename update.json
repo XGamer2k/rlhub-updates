@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.rlhub.app",
-  "versionCode": 43,
-  "versionName": "1.2.1",
-  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.2.1/RLHubv1.2.1.apk",
-  "sha256": "4a4ee8900c7bf1035771a3aba66ba0d5ab7bdfc94d7b9f507692188d25f1ed37",
-  "sizeBytes": 50782196,
+  "versionCode": 44,
+  "versionName": "1.2.2",
+  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.2.2/RLHubv1.2.2.apk",
+  "sha256": "999b18763f6499775e6f49ded3c756b531948e0fbd45a1da2775eb259bece8ef",
+  "sizeBytes": 50782192,
   "minSdk": 28,
-  "publishedAt": "2026-12-14T07:53:42Z",
-  "releaseNotes": "RL Hub v1.2.1 — Tracker profile links\n\n- Repair saved short Tracker links when opening them through the full Rocket League profile route.\n- Leave the optional Tracker URL blank to generate a profile link from the saved Epic display name or SteamID64.\n- Preserve valid Epic, Steam, PlayStation and Xbox profiles, with names safely encoded.\n- Preview the link in Edit account, flag malformed explicit links and explain missing lookup details.\n- Keep existing saved accounts, rank/replay identifiers, personalised Home and notification inbox.\n\nTracker's own outages or missing profiles remain outside RL Hub's control. No collector or trial-key changes are required.\n\nVersion code/name: 43 / 1.2.1."
+  "publishedAt": "2026-12-19T10:07:54Z",
+  "releaseNotes": "RL Hub v1.2.2 — Pentathlon round order\n\nOpen Tournaments and tap Show mode rotation. Pentathlon rounds now run from first to last, numbered 1–5. New lineups and familiar modes in a different sequence follow the same rule.\n\nThe fix also applies to saved schedules and Second Chance. Your reminders, accounts and service settings stay as they are."
 }
