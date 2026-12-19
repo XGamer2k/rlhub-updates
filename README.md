@@ -4,6 +4,10 @@
 
 Already have RL Hub? Open **Settings > App updates > Check for updates**, download, then confirm Android's installation prompt. Keep the existing app installed to preserve its settings.
 
+## v1.2.2 — Pentathlon round order
+
+Open **Tournaments → Show mode rotation**. The first mode now appears at the top and the final mode at the bottom. The app numbers the rounds and uses the sequence for that event, including new lineups and Second Chance.
+
 ## v1.2.1 — Tracker profile links
 
 Saved short Tracker links now open through the complete Rocket League profile route. In **Accounts > Edit account**, leave the optional Tracker URL blank to use your saved Epic display name or SteamID64, or paste a full Epic, Steam, PlayStation or Xbox profile link. A preview shows the resolved link and malformed explicit links are flagged before saving. The Epic Account ID for ranks and replays remains separate from the display name used by the Tracker website.

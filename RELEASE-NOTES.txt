@@ -1,11 +1,5 @@
-RL Hub v1.2.1 — Tracker profile links
+RL Hub v1.2.2 — Pentathlon round order
 
-- Repair saved short Tracker links when opening them through the full Rocket League profile route.
-- Leave the optional Tracker URL blank to generate a profile link from the saved Epic display name or SteamID64.
-- Preserve valid Epic, Steam, PlayStation and Xbox profiles, with names safely encoded.
-- Preview the link in Edit account, flag malformed explicit links and explain missing lookup details.
-- Keep existing saved accounts, rank/replay identifiers, personalised Home and notification inbox.
+Open Tournaments and tap Show mode rotation. Pentathlon rounds now run from first to last, numbered 1–5. New lineups and familiar modes in a different sequence follow the same rule.
 
-Tracker's own outages or missing profiles remain outside RL Hub's control. No collector or trial-key changes are required.
-
-Version code/name: 43 / 1.2.1.
+The fix also applies to saved schedules and Second Chance. Your reminders, accounts and service settings stay as they are.
