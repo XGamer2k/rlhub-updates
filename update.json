@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.rlhub.app",
-  "versionCode": 44,
-  "versionName": "1.2.2",
-  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.2.2/RLHubv1.2.2.apk",
-  "sha256": "999b18763f6499775e6f49ded3c756b531948e0fbd45a1da2775eb259bece8ef",
-  "sizeBytes": 50782192,
+  "versionCode": 45,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/XGamer2k/rlhub-updates/releases/download/v1.3.0/RLHubv1.3.0.apk",
+  "sha256": "8d8f3517045d41352464e493b04f4a406f4c08556100bea4badd840b3bfd0a08",
+  "sizeBytes": 50831348,
   "minSdk": 28,
-  "publishedAt": "2026-12-19T10:07:54Z",
-  "releaseNotes": "RL Hub v1.2.2 — Pentathlon round order\n\nOpen Tournaments and tap Show mode rotation. Pentathlon rounds now run from first to last, numbered 1–5. New lineups and familiar modes in a different sequence follow the same rule.\n\nThe fix also applies to saved schedules and Second Chance. Your reminders, accounts and service settings stay as they are."
+  "publishedAt": "2026-12-20T23:46:04Z",
+  "releaseNotes": "RL Hub v1.3.0 — Custom rank previews\n\nIn Accounts, expand a card and tap Customise preview. Pick a mode for Left, Centre and Right, then tap Save. Selecting a mode already on the card swaps the two positions.\n\nSave a different layout for each account or apply it to all current accounts. Reset to defaults restores 1v1, 2v2 and 3v3. Missing ranks show a dash until they sync."
 }
