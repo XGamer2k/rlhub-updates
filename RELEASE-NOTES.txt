@@ -1,5 +1,5 @@
-RL Hub v1.2.2 — Pentathlon round order
+RL Hub v1.3.0 — Custom rank previews
 
-Open Tournaments and tap Show mode rotation. Pentathlon rounds now run from first to last, numbered 1–5. New lineups and familiar modes in a different sequence follow the same rule.
+In Accounts, expand a card and tap Customise preview. Pick a mode for Left, Centre and Right, then tap Save. Selecting a mode already on the card swaps the two positions.
 
-The fix also applies to saved schedules and Second Chance. Your reminders, accounts and service settings stay as they are.
+Save a different layout for each account or apply it to all current accounts. Reset to defaults restores 1v1, 2v2 and 3v3. Missing ranks show a dash until they sync.

@@ -4,6 +4,12 @@
 
 Already have RL Hub? Open **Settings > App updates > Check for updates**, download, then confirm Android's installation prompt. Keep the existing app installed to preserve its settings.
 
+## v1.3.0 — Custom rank previews
+
+Open **Accounts**, expand a card and tap **Customise preview**. Choose any three modes in order, such as **2v2 · Tournament · Dropshot**. Picking a mode already on the card swaps the two positions. Tap **Save** for that account or tick **Apply to all** first to update every current account.
+
+Choices stay on this device through rank refreshes. Missing ranks show a dash. **Reset to defaults** restores 1v1, 2v2 and 3v3. The full rank list and Home stay unchanged.
+
 ## v1.2.2 — Pentathlon round order
 
 Open **Tournaments → Show mode rotation**. The first mode now appears at the top and the final mode at the bottom. The app numbers the rounds and uses the sequence for that event, including new lineups and Second Chance.
