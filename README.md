@@ -4,6 +4,20 @@
 
 Already have RL Hub? Open **Settings > App updates > Check for updates**, download, then confirm Android's installation prompt. Keep the existing app installed to preserve its settings.
 
+## v1.4.2 — Rocket League Twitch Drops
+
+RL Hub can now scan for Rocket League Twitch Drops on your phone and suggest a live channel. No PC or service key is needed for the scanner.
+
+1. Open **Home → Twitch Drops → Background audio**. Enable notifications for campaign alerts.
+2. Tap **Watch** to open the suggested channel in the official Twitch app. If there’s no Rocket League campaign, **Test another game** lets you try the feature without alerts for that game.
+3. In Twitch, set **Background Audio** to **Always** and turn on **Audio Only**. Confirm playback before you lock your phone.
+
+**What works with the screen off**
+
+RL Hub can keep checking for campaigns, and Twitch can keep playing a stream you started. Starting a new stream still takes a tap. Check **Drops Inventory** in Twitch to confirm progress and claim rewards. Channel eligibility and progress are up to Twitch.
+
+The scanner uses the [TTV Alerts catalogue](https://ttv-alerts.com/api.md). Background scans are on by default and can be switched off on the same screen. The feed allows one check every 15 minutes per network address. Android can delay checks, so short campaigns may be missed.
+
 ## v1.3.0 — Custom rank previews
 
 Open **Accounts**, expand a card and tap **Customise preview**. Choose any three modes in order, such as **2v2 · Tournament · Dropshot**. Picking a mode already on the card swaps the two positions. Tap **Save** for that account or tick **Apply to all** first to update every current account.

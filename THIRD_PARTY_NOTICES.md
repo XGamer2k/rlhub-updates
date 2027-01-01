@@ -1,5 +1,9 @@
 # Third-party notices
 
+## Twitch Drops campaigns
+
+The phone checks the [TTV Alerts public catalogue](https://ttv-alerts.com/api.md) for campaigns and live channels. The request goes directly to TTV Alerts without a Twitch login or service key. Background checks can be disabled in **Home → Twitch Drops → Background audio**. Playback, eligibility, watch progress and claims are handled by Twitch. RL Hub is an independent fan app and is unaffiliated with Twitch or TTV Alerts.
+
 ## Item catalogue search and tracking
 
 The searchable item catalogue uses the public [rl.source.gs item feed](https://rl.source.gs/api/items/). The included offline snapshot contains 9,312 item records (provider build 26349479, extracted 26 November 2026); refreshed metadata retains the provider's provenance. The tracking screen displays a visible, tappable **Item catalogue from rl.source.gs** link. Requests use public feeds without a collector key. The [source.gs API policy](https://source.gs/api/) calls for reasonable request rates and linkbacks and prohibits presenting wholesale republished data as one's own. This catalogue is attributed to rl.source.gs; RL Hub claims no ownership of the provider's data or Rocket League artwork. Game names, item names and trademarks belong to their respective rights holders. Catalogue presence and paint metadata do not guarantee current Shop availability.

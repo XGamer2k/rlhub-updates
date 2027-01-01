@@ -1,5 +1,9 @@
-RL Hub v1.3.0 — Custom rank previews
+RL Hub v1.4.2 — Rocket League Twitch Drops
 
-In Accounts, expand a card and tap Customise preview. Pick a mode for Left, Centre and Right, then tap Save. Selecting a mode already on the card swaps the two positions.
+RL Hub can now scan for Rocket League Twitch Drops on your phone and suggest a live channel. No PC or service key is needed for the scanner.
 
-Save a different layout for each account or apply it to all current accounts. Reset to defaults restores 1v1, 2v2 and 3v3. Missing ranks show a dash until they sync.
+Open Home → Twitch Drops → Background audio. Allow notifications for alerts. Tap Watch to open a suggested channel in Twitch, or use Test another game if there’s no Rocket League campaign.
+
+Set Twitch Background Audio to Always and enable Audio Only. Confirm playback before locking. A new stream still needs a tap. Check progress and claim rewards in Twitch Drops Inventory.
+
+Background scans are on by default. The TTV Alerts catalogue permits one check every 15 minutes per network address. Android may delay checks.
